@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoVerse - Beyond Human Limits | Advanced Automotive Solutions</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-rocket"></i> AutoVerse
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+                <li class="nav-item"><a href="#vehicles" class="nav-link">Vehicles</a></li>
+                <li class="nav-item"><a href="#technology" class="nav-link">Technology</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Beyond Human Limits</h1>
+            <p class="hero-subtitle">Revolutionary Automotive Technology for the Future</p>
+            <button class="cta-button" onclick="scrollToSection('features')">Explore Now</button>
+        </div>
+        <div class="hero-background"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2>Our Key Features</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                <h3>AI-Powered Performance</h3>
+                <p>Advanced AI systems optimize every aspect of vehicle performance in real-time.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Autonomous Safety</h3>
+                <p>Level 5 autonomous driving with predictive safety systems and zero incidents.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Eco-Friendly</h3>
+                <p>100% electric with renewable energy integration and carbon-negative footprint.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-wifi"></i></div>
+                <h3>5G Connected</h3>
+                <p>Real-time connectivity for seamless communication and data synchronization.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                <h3>Smart Learning</h3>
+                <p>Machine learning adapts to driver behavior and preferences automatically.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-cube"></i></div>
+                <h3>Quantum Computing</h3>
+                <p>Next-gen quantum processors for ultra-fast decision making and analysis.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicles Section -->
+    <section id="vehicles" class="vehicles">
+        <h2>Our Vehicle Lineup</h2>
+        <div class="vehicles-container">
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <i class="fas fa-car"></i>
+                </div>
+                <h3>Tesla Nova Ultra</h3>
+                <div class="vehicle-specs">
+                    <p><strong>0-60:</strong> 1.8 seconds</p>
+                    <p><strong>Range:</strong> 1000+ miles</p>
+                    <p><strong>Top Speed:</strong> 220 mph</p>
+                    <p><strong>Price:</strong> $89,999</p>
+                </div>
+                <button class="vehicle-btn" onclick="addToCart('Tesla Nova Ultra', 89999)">Add to Cart</button>
+            </div>
+
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <i class="fas fa-truck"></i>
+                </div>
+                <h3>Titan X-Series SUV</h3>
+                <div class="vehicle-specs">
+                    <p><strong>0-60:</strong> 3.2 seconds</p>
+                    <p><strong>Range:</strong> 900 miles</p>
+                    <p><strong>Top Speed:</strong> 180 mph</p>
+                    <p><strong>Price:</strong> $124,999</p>
+                </div>
+                <button class="vehicle-btn" onclick="addToCart('Titan X-Series SUV', 124999)">Add to Cart</button>
+            </div>
+
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3>Apex Hypercar</h3>
+                <div class="vehicle-specs">
+                    <p><strong>0-60:</strong> 1.2 seconds</p>
+                    <p><strong>Range:</strong> 1200 miles</p>
+                    <p><strong>Top Speed:</strong> 300 mph</p>
+                    <p><strong>Price:</strong> $299,999</p>
+                </div>
+                <button class="vehicle-btn" onclick="addToCart('Apex Hypercar', 299999)">Add to Cart</button>
+            </div>
+
+            <div class="vehicle-card">
+                <div class="vehicle-image">
+                    <i class="fas fa-compact-disc"></i>
+                </div>
+                <h3>Quantum City Car</h3>
+                <div class="vehicle-specs">
+                    <p><strong>0-60:</strong> 4.5 seconds</p>
+                    <p><strong>Range:</strong> 600 miles</p>
+                    <p><strong>Top Speed:</strong> 140 mph</p>
+                    <p><strong>Price:</strong> $45,999</p>
+                </div>
+                <button class="vehicle-btn" onclick="addToCart('Quantum City Car', 45999)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology">
+        <h2>Advanced Technology</h2>
+        <div class="tech-content">
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-microchip"></i></div>
+                <h3>Quantum Processing Unit</h3>
+                <p>Processes 10 million parameters per millisecond with zero latency.</p>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-network-wired"></i></div>
+                <h3>Neural Network Integration</h3>
+                <p>Deep learning systems that understand and predict road conditions.</p>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-eye"></i></div>
+                <h3>360° Vision System</h3>
+                <p>Augmented reality with night vision and thermal imaging capabilities.</p>
+            </div>
+            <div class="tech-item">
+                <div class="tech-icon"><i class="fas fa-battery-full"></i></div>
+                <h3>Graphene Batteries</h3>
+                <p>Next-gen batteries with 10x energy density and instant charging.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <h3 id="stat1">0</h3>
+            <p>Vehicles Sold</p>
+        </div>
+        <div class="stat-item">
+            <h3 id="stat2">0</h3>
+            <p>Happy Customers</p>
+        </div>
+        <div class="stat-item">
+            <h3 id="stat3">0</h3>
+            <p>Countries</p>
+        </div>
+        <div class="stat-item">
+            <h3 id="stat4">0</h3>
+            <p>Miles Driven</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-form">
+                <form id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Silicon Valley, California, USA</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (800) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@autoverse.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>24/7 Support Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <h3>Total: $<span id="cartTotal">0</span></h3>
+            </div>
+            <div class="cart-buttons">
+                <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+                <button class="continue-btn" onclick="closeCart()">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 AutoVerse. All rights reserved. | Beyond Human Limits</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
